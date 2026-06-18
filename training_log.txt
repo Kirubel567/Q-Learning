@@ -1,0 +1,4 @@
+Slippery training complete: 50000 episodes, final 100-ep avg reward: 0.270
+Non-slippery training complete: 30000 episodes, final 100-ep avg reward: 0.900
+Slippery Success Rate (100 episodes): 28.00%
+Non-Slippery Success Rate (100 episodes): 100.00%
